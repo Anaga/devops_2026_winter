@@ -90,3 +90,8 @@ git version 2.50.1 (Apple Git-155)
 ```
 
 ## Task 4 - Questions
+1. I got online back when I reconnected MQTT Explorer to the same broker. After I stopped the container and started a new one, the status was gone. Docker removed the old container because I used --rm, and Mosquitto was keeping the status in memory. To keep it after a restart, I would enable persistence in Mosquitto and use a Docker volume for its data.
+
+2. eclipse-mosquitto:2 is the image Docker downloaded. The container is what Docker created from that image to run Mosquitto. After I stopped the container, the image was still listed in docker images.
+
+3. When sending scans by hand, I could forget to increase seq and send the same number twice. I could also remove a network and forget to update found. A program can increment seq and count the networks automatically.
