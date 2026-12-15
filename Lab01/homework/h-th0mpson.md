@@ -4,9 +4,12 @@
 GitHub username: h-th0mpson
 
 ## Task 2
-GitLab username: h-th0mpson ; verified: yes
+GitLab username: h-th0mpson 
+verified: yes
 
 ## Task 3 
+
+```text
 $ docker version
 
 Client:
@@ -76,5 +79,5 @@ Python 3.14.4
 $ git --version
 
 git version 2.53.0
-
+```
 ## Task 4 - Questions
