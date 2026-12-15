@@ -81,12 +81,17 @@ $ git --version
 git version 2.53.0
 ```
 ## Task 4 - Questions
-1.The messages disappeared because Mosquitto stores retained messages in RAM by default. When the container stops, the Mosquitto process terminates and the data in RAM is lost.
-To save the massages, i need to enable persistence in the Mosquitto configuration(persistence true ; persistence_location /mosquitto/data), which allow it to save data to disk. Then i need to remove the --rm flag, which automatically deletes the container and its filesystem when it exits, or use a Docker volume or bind mount to store the data outside the container.
+1. The messages disappeared because Mosquitto stores retained messages in RAM by default. When the container stops, the Mosquitto process terminates and the data in RAM is lost.
+To save the massages, i need to enable persistence in the Mosquitto configuration(persistence true ; persistence_location /mosquitto/data), which allow it to save data to disk. Then i need to remove the --rm flag, which automatically deletes the container and its filesystem when it exits, or use a Docker volume or bind mount to store the data outside the container.  
 
-Sources:   
-https://docs.docker.com/engine/storage/  
-https://mosquitto.org/man/mosquitto-conf-5.html  
-$ man docker-run
+    Sources:   
+    https://docs.docker.com/engine/storage/  
+    https://mosquitto.org/man/mosquitto-conf-5.html  
+    $ man docker-run
 
-2.
+2. A docker image(ex. eclipse-mosquitto) contains the application's code(ex. Eclipse Mosquitto), libraries, dependencies, configuration files(ex. mosquitto-no-auth.conf), while a container is an isolated environment created from that image in which the application runs.  
+
+    Source:  
+    https://docs.docker.com/learn/content/what-is-a-container/
+
+3. Human error when entering data, forgetting to update seq or found, or using an invalid enc value.
