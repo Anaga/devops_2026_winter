@@ -4,7 +4,7 @@
 GitHub username: h-th0mpson
 
 ## Task 2
-GitLab username: h-th0mpson 
+GitLab username: h-th0mpson  
 verified: yes
 
 ## Task 3 
@@ -81,3 +81,12 @@ $ git --version
 git version 2.53.0
 ```
 ## Task 4 - Questions
+1.The messages disappeared because Mosquitto stores retained messages in RAM by default. When the container stops, the Mosquitto process terminates and the data in RAM is lost.
+To save the massages, i need to enable persistence in the Mosquitto configuration(persistence true ; persistence_location /mosquitto/data), which allow it to save data to disk. Then i need to remove the --rm flag, which automatically deletes the container and its filesystem when it exits, or use a Docker volume or bind mount to store the data outside the container.
+
+Sources:   
+https://docs.docker.com/engine/storage/  
+https://mosquitto.org/man/mosquitto-conf-5.html  
+$ man docker-run
+
+2.
