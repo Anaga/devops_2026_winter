@@ -35,7 +35,7 @@ Materials appear here on the day of the lab or the day before.
 | # | Date | Folder | Topic |
 |---|------|--------|-------|
 | 1 | Wed 2026-12-09 | [Lab01](Lab01) | Be the board - MQTT by hand, first container |
-| 2 | Wed 2026-12-16 | Lab02 | Docker I - images, Dockerfile, the fake board as a program |
+| 2 | Wed 2026-12-16 | [Lab02](Lab02) | Docker I - images, Dockerfile, the fake board as a program |
 | 3 | Wed 2026-12-23 | Lab03 | Docker II - Compose: the whole system in one command |
 | 4 | Wed 2026-12-30 | Lab04 | GitHub Actions I - test, build, push an image |
 | 5 | Wed 2027-01-06 | Lab05 | GitHub Actions II - versions, releases, a bug the CI catches |

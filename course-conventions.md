@@ -15,12 +15,19 @@ your work, in your fork.
 
 ## 2. Language and characters
 
-- Everything you write in the course is in English: code, comments,
-  commit messages, issues, pull requests, homework. You may ask
-  questions in Russian.
-- Plain ASCII only: no emoji, no long dashes, no curly quotes, no arrow
-  symbols. Use `->`, `-` and `"`. Text editors and chat apps insert curly
-  quotes - in a JSON file or a YAML file they break things.
+- Everything that is part of the project is in English: code, comments,
+  configuration, commit messages, branch names, and issues and pull
+  requests in `wifiscan`. That is how real teams work, and the dev team
+  reads it.
+- Your own words may be in Russian or in English, as you prefer:
+  answers to homework questions, explanations, notes, feedback to the
+  instructor. Technical terms, commands and command output stay as they
+  are - do not translate them.
+- Plain ASCII in everything that is code, configuration or a command:
+  no emoji, no long dashes, no curly quotes, no arrow symbols. Use `->`,
+  `-` and `"`. Text editors and chat apps insert curly quotes - in a
+  JSON file, a YAML file or a shell command they break things. Russian
+  text in your answers is of course fine.
 
 ## 3. Repos
 
@@ -70,3 +77,18 @@ Commands in handouts are written for a bash shell (Linux, macOS, Git
 Bash, WSL). In PowerShell some things look different - see the cheat
 sheet "bash vs PowerShell". When a command fails on Windows, first check
 whether it is a shell difference.
+
+## 9. Python: always `python`
+
+The course uses Python 3.14, and every handout writes `python` - never
+`python3` or `python3.14`. Make sure `python --version` prints 3.14.x
+on your machine (one-time setup):
+
+| System | One-time setup |
+|--------|----------------|
+| Windows | Python install manager: `py install 3.14`, then `py install --configure` (adds the aliases to PATH), then open a new terminal |
+| Ubuntu / WSL | `sudo apt install python-is-python3` |
+| macOS (Homebrew) | `brew install python@3.14`, then add `$(brew --prefix python@3.14)/libexec/bin` to PATH in `~/.zshrc` and open a new terminal |
+
+Inside a virtual environment and inside a `python:3.14` container,
+`python` is always there.

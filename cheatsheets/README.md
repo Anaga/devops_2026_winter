@@ -6,10 +6,10 @@ lab where you need them.
 
 | Cheat sheet | Needed from | Status |
 |-------------|-------------|--------|
-| Git and GitHub: fork, branch, commit, pull request, sync | Lab02 | coming |
-| Python virtual environments and pip | Lab02 | coming |
-| bash vs PowerShell | Lab02 | coming |
-| Docker CLI | Lab02 | coming |
+| [Git and GitHub: fork, branch, commit, pull request, sync](git.md) | Lab02 | ready |
+| [Python virtual environments and pip](python-venv.md) | Lab02 | ready |
+| [bash vs PowerShell vs cmd](shells.md) | Lab02 | ready |
+| [Docker CLI](docker-cli.md) | Lab02 | ready |
 | Docker Compose | Lab03 | coming |
 | MQTT: mosquitto_pub / mosquitto_sub | Lab03 | coming |
 | SQL on the wifiscan database (psql) | Lab03 | coming |
