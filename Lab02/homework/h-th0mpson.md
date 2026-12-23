@@ -70,4 +70,15 @@ hw
 
 ## Task 2 - Questions
 ## Task 3 - Services
+
+| Service   | How it starts (command, from which folder) | Settings it needs (env variables)                                                                                                                       | Port it listens on | Talks to |
+|-----------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|----------|
+| fake-esp  | python -m fake-esp, services/fake-esp/src  | MQTT_HOST; MQTT_PORT; MQTT_USER; MQTT_PASSWORD; TOPIC_PREFIX; BOARD_ID; BOARD_NAME; INTERVAL_S; NETWORKS; BAD_MSG_RATE; OFFLINE_AFTER_S; SEED; LOG_LEVEL|         |broker (MQTT, client)|
+| mosquitto | (ready-made image)                         |                                                                                                                                                         |        1883        |          |
+| ingest    | python -m ingest, services/ingest          | MQTT_HOST; MQTT_PORT; MQTT_USER; MQTT_PASSWORD; TOPIC_PREFIX; DATABASE_URL; LOG_LEVEL                                                                   |                    |broker (MQTT, client), postgres (SQL)|
+| postgres  | (ready-made image)                         |                                                                                                                                                         |        5432        |          |
+| api       | pyhton -m api, service/api                 | DATABASE_URL; HOST; PORT; APP_VERSION; APP_COLOR; GIT_SHA; NETWORK_TIL_S; STALE_AFTER_S; LOG_LEVER                                                      |        8000        |postgres(SQL)|
+| web       |                                            |                                                                                                                                                         |         80      |api (HTTP, from the browser)|
+
+
 ## Task 4 - README problem (stretch)
